@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "cards": [
   {
    "id": "q001",
@@ -1041,6 +1041,134 @@
    "title": "Keep forever",
    "q": "What's an ordinary moment from our life, dogs, cats and all, that you'd want to keep forever?",
    "added": "2026-11-22"
+  },
+  {
+   "id": "q131",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "Me time",
+   "q": "Did you get any time just for yourself this week? How much do you need next week, and how can I help protect it?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q132",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "Stalled decision",
+   "q": "What's one decision we keep putting off? Let's give it five minutes right now and see if we can settle it.",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q133",
+   "kind": "reflect",
+   "rarity": 0,
+   "title": "Biggest laugh",
+   "q": "What made us laugh the hardest together this week? Retell it, even if it's only funny to us.",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q134",
+   "kind": "reflect",
+   "rarity": 1,
+   "title": "Time capsule",
+   "q": "The year's almost over. Which three moments from our past twelve months would you put in a time capsule, and why?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q135",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "Enough",
+   "q": "What does 'enough' look like to you, in money, time or success? Do you think we picture it the same way?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q136",
+   "kind": "deep",
+   "rarity": 1,
+   "title": "Our traditions",
+   "q": "What traditions do you want us to build that are completely our own, not borrowed from either of our families?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q137",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "Dream ride trip",
+   "q": "Build our dream snowboarding trip: which mountain, where we stay, the first run of the day, and the apr\u00e8s meal.",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q138",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "Sweater squad",
+   "q": "Would you rather put the dogs or the cats in matching holiday sweaters? Design the sweaters and predict how it goes.",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q139",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Nature documentary",
+   "q": "Narrate me getting ready in the morning like a hushed nature documentary host.",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q140",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Pet court",
+   "q": "Our pets put one of us on trial. Who's the defendant, what's the charge, and who's the star witness?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q141",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "Pocket note",
+   "q": "Write a flirty note I'd find in my jacket pocket later. Read it out loud now, or make me wait.",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q142",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "Hold out",
+   "q": "What's my most effective way to tease you, and be honest: how long can you actually hold out?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q143",
+   "kind": "intimate",
+   "rarity": 0,
+   "title": "Everyday touch",
+   "q": "What kind of non-sexual touch, like cuddling, hand-holding or a back rub, helps you feel close to me? Are we getting enough?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q144",
+   "kind": "intimate",
+   "rarity": 0,
+   "title": "Stress and desire",
+   "q": "How does stress or a busy week affect your desire, and what helps us stay close when life gets in the way?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q145",
+   "kind": "love",
+   "rarity": 0,
+   "title": "Tiny ritual",
+   "q": "What's a tiny daily ritual we could start this week that says 'I love you' without any words?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "q146",
+   "kind": "love",
+   "rarity": 1,
+   "title": "Note to future us",
+   "q": "Say one sentence to us a year from now. What do you hope we're still doing, laughing about and promising each other?",
+   "added": "2026-11-29"
   }
  ]
 }
