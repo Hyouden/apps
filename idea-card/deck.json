@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "cards": [
   {
    "id": "c001",
@@ -937,6 +937,168 @@
    "body": "Riders and skaters often improve fastest by tagging along with people a little better than them. You see lines you'd never pick, borrow some of their confidence and push your pace without trying. The same goes for work, games and anything else you want to get good at.",
    "chew": "Who's a little ahead of you that you could spend more time around?",
    "added": "2026-11-22"
+  },
+  {
+   "id": "c105",
+   "kind": "deep",
+   "rarity": 1,
+   "title": "The butterfly dream",
+   "body": "Zhuangzi dreamed he was a butterfly, fluttering happily with no idea he was a man. Waking up, he couldn't tell if he'd dreamed the butterfly, or the butterfly was now dreaming him. Taoists read it as a hint that the lines we draw between things are softer than they look.",
+   "chew": "How sure are you about where 'you' ends and everything else begins?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c106",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "The child at the well",
+   "body": "The Confucian thinker Mencius argued that anyone who suddenly saw a toddler about to fall into a well would feel a jolt of alarm, before any thought of reward or reputation. To him, that reflex showed goodness starts in us like a sprout that needs tending.",
+   "chew": "When did you last act kindly before you had time to think about it?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c107",
+   "kind": "deep",
+   "rarity": 2,
+   "title": "Sitting quietly in a room",
+   "body": "Blaise Pascal wrote that all of humanity's troubles come from one thing: people can't sit quietly alone in a room. We grab noise and distraction so we never have to face our own thoughts. He noticed this more than 350 years before smartphones.",
+   "chew": "What thought are you avoiding every time you reach for your phone?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c108",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "What if everyone did?",
+   "body": "Immanuel Kant offered a test for any choice: imagine it as a rule everyone follows. If everyone made promises they planned to break, promises would stop meaning anything, so making one fails the test.",
+   "chew": "Which of your small habits would wreck the world if everyone did it?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c109",
+   "kind": "steady",
+   "rarity": 0,
+   "title": "Occam's razor",
+   "body": "The medieval friar William of Ockham is credited with a simple rule: don't pile on assumptions you don't need. When the printer dies, check the cable before you suspect sabotage. The simplest explanation that fits the facts is the best place to start.",
+   "chew": "What complicated story are you telling yourself that has a simpler explanation?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c110",
+   "kind": "steady",
+   "rarity": 1,
+   "title": "Regression to the mean",
+   "body": "While teaching Israeli Air Force flight instructors, psychologist Daniel Kahneman heard one insist that praise made cadets worse and yelling made them better. Really, an unusually great or awful attempt tends to be followed by a more ordinary one, whatever anyone says.",
+   "chew": "What one great or terrible day are you reading too much into?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c111",
+   "kind": "steady",
+   "rarity": 0,
+   "title": "Gall's law",
+   "body": "Author John Gall observed that complex systems that work almost always grew out of simple systems that worked. Ones designed complicated from scratch usually don't work and can't be patched until they do. Start small, get it running, then grow it.",
+   "chew": "What's the simplest version of your big idea that could work this week?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c112",
+   "kind": "funny",
+   "rarity": 1,
+   "title": "The box was the gift",
+   "body": "You buy your cat a fancy $40 bed, and it moves straight into the box the bed came in. You didn't buy a cat bed. You bought a premium box with free packing material.",
+   "chew": "What 'box' in your life do you love more than the expensive thing it came with?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c113",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Too good to drink",
+   "body": "In every RPG you save the best potions for a real emergency. Then you beat the final boss on 3% health and roll credits carrying 99 elixirs you never touched.",
+   "chew": "What are you saving for 'a real emergency' that you should just use?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c114",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "The bulk box",
+   "body": "Every trading card player owns a shoebox of thousands of cards worth roughly nothing. They will never throw it away, because somewhere in there might be a card that's worth four dollars someday.",
+   "chew": "What 'bulk box' are you hanging onto just in case?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c115",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Quick question",
+   "body": "At the office, a 'quick question' is never quick and rarely one question. It's a side quest that walks up to your desk at 4:55 and offers no XP.",
+   "chew": "If quick questions gave XP, what level would you be by now?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c116",
+   "kind": "bender",
+   "rarity": 2,
+   "title": "Gabriel's horn",
+   "body": "Spin the graph of 1/x, from 1 onward, around the x-axis and you get a trumpet that goes on forever. In the 1640s Evangelista Torricelli showed it still holds only a limited volume. Yet its surface is infinite: you could fill it with paint but never coat it.",
+   "chew": "Can something be small enough to fill and too big to paint at the same time?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c117",
+   "kind": "bender",
+   "rarity": 1,
+   "title": "The raven paradox",
+   "body": "Philosopher Carl Hempel pointed out that 'all ravens are black' means the same as 'anything that isn't black isn't a raven.' So every green apple you see is, technically, evidence about ravens.",
+   "chew": "Is that nonsense, or just the weakest evidence in the world?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c118",
+   "kind": "bender",
+   "rarity": 0,
+   "title": "Simpson's paradox",
+   "body": "In a 1986 kidney stone study, one treatment did better on small stones and better on large stones, yet looked worse overall. Doctors had simply used it more often on the harder cases.",
+   "chew": "Where might an overall number be hiding the real story?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c119",
+   "kind": "fuel",
+   "rarity": 1,
+   "title": "Practice at the edge",
+   "body": "Psychologist Anders Ericsson found experts don't just log hours. They practice slightly past what they can already do, get quick feedback, and fix one weakness at a time. Comfortable reps feel productive but stop teaching you much.",
+   "chew": "What skill do you keep practicing only in the comfortable zone?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c120",
+   "kind": "fuel",
+   "rarity": 1,
+   "title": "Judge the play, not the draw",
+   "body": "Even the best competitive card players lose plenty of matches to bad draws and bad matchups. So a single loss isn't a verdict on you. Keep making the right plays, and over hundreds of games the results catch up.",
+   "chew": "What recent 'loss' was actually a good play with a bad draw?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c121",
+   "kind": "fuel",
+   "rarity": 0,
+   "title": "Call it excitement",
+   "body": "Nerves and excitement feel almost the same in your body: racing heart, sharp focus. In studies by Alison Wood Brooks, people told to say 'I am excited' before singing or giving a speech did better than people told to calm down.",
+   "chew": "What's coming up that you could call exciting instead of scary?",
+   "added": "2026-11-29"
+  },
+  {
+   "id": "c122",
+   "kind": "fuel",
+   "rarity": 0,
+   "title": "Hike-a-bike still counts",
+   "body": "Every mountain biker has hit a climb too steep to ride and pushed the bike up on foot. Nobody at the top asks how you got there. Walking the hard part is still finishing the trail.",
+   "chew": "Where are you refusing to walk when walking would still get you to the top?",
+   "added": "2026-11-29"
   }
  ]
 }
