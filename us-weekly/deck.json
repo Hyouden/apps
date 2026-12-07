@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "cards": [
   {
    "id": "q001",
@@ -1169,6 +1169,134 @@
    "title": "Note to future us",
    "q": "Say one sentence to us a year from now. What do you hope we're still doing, laughing about and promising each other?",
    "added": "2026-11-29"
+  },
+  {
+   "id": "q147",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "Holiday stretch",
+   "q": "The holidays are coming up fast. What's one part of the season you want to protect, and one obligation we could politely skip?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q148",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "In the loop",
+   "q": "How well did we keep each other in the loop this week? Was there a plan or change that caught you off guard?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q149",
+   "kind": "reflect",
+   "rarity": 0,
+   "title": "Outside view",
+   "q": "If a friend had watched us all week, what would they say we did really well, and what would they gently tease us about?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q150",
+   "kind": "reflect",
+   "rarity": 1,
+   "title": "Weathered it",
+   "q": "Think of the hardest stretch we've gotten through together. What did it show you about us that you still carry with you?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q151",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "Me and us",
+   "q": "How much of 'me' do you want to keep separate from 'us'? Is there a part of your life you'd like to stay just yours?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q152",
+   "kind": "deep",
+   "rarity": 1,
+   "title": "Brave thing",
+   "q": "What's the bravest thing you hope to do in your life, and how would you want me beside you while you do it?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q153",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "Our video game",
+   "q": "If our life were a co-op video game, what's the final boss, what's each of our special abilities, and what's the most annoying side quest?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q154",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "New or again",
+   "q": "Would you rather spend a week somewhere neither of us can read the menus, or go back to a favorite city and do everything we skipped?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q155",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Partner review",
+   "q": "Leave me a one-to-five-star review as a partner, with one glowing comment and one 'room for improvement' note. Pettiness encouraged.",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q156",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Conspiracy board",
+   "q": "What's a ridiculous conspiracy theory you have about me? Lay out your evidence like a detective with a corkboard and red string.",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q157",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "Three words",
+   "q": "Describe what you'd like to do with me later tonight using only three words. I get one follow-up question.",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q158",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "Staring contest",
+   "q": "Hold eye contact with me for thirty seconds without laughing. Whoever breaks first owes the other a kiss of the winner's choosing.",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q159",
+   "kind": "intimate",
+   "rarity": 0,
+   "title": "Easier to say",
+   "q": "What makes it easier or harder for you to talk about sex with me? How can I make these conversations feel safer?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q160",
+   "kind": "intimate",
+   "rarity": 0,
+   "title": "Planned or spontaneous",
+   "q": "How do you feel about planning time for intimacy versus waiting for it to happen on its own? What mix feels right for us?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q161",
+   "kind": "love",
+   "rarity": 0,
+   "title": "Sound of us",
+   "q": "What's your favorite sound in our life together: a certain laugh, the cats purring, the dogs losing it at the doorbell? Tell me why.",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "q162",
+   "kind": "love",
+   "rarity": 1,
+   "title": "With you",
+   "q": "Finish this sentence: 'With you, I get to be...' Then tell me a moment this year when that felt completely true.",
+   "added": "2026-12-06"
   }
  ]
 }
