@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "cards": [
   {
    "id": "c001",
@@ -1099,6 +1099,168 @@
    "body": "Every mountain biker has hit a climb too steep to ride and pushed the bike up on foot. Nobody at the top asks how you got there. Walking the hard part is still finishing the trail.",
    "chew": "Where are you refusing to walk when walking would still get you to the top?",
    "added": "2026-11-29"
+  },
+  {
+   "id": "c123",
+   "kind": "deep",
+   "rarity": 1,
+   "title": "Where death is, you aren't",
+   "body": "Epicurus argued death can't hurt you, because when it arrives you're no longer there to be harmed. The Roman poet Lucretius, a later Epicurean, added a mirror test: nobody frets about the endless time before they were born, so why dread the endless time after?",
+   "chew": "Does it bother you that you missed the universe's first 13.8 billion years?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c124",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "The empty hub",
+   "body": "The Tao Te Ching notes that thirty spokes meet at a wheel's hub, but the empty space at the center, where the axle fits, is what makes the wheel useful. A bowl works because of its hollow. A day with no gaps works about as well as a solid bowl.",
+   "chew": "Where could you leave one gap in your week on purpose?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c125",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "Wise about not knowing",
+   "body": "When the oracle at Delphi reportedly said no one was wiser than Socrates, he set out to prove it wrong by questioning experts. He found they believed they knew far more than they did. His only edge, he decided, was knowing how little he knew.",
+   "chew": "What do you 'know' that would fall apart if someone kept asking you why?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c126",
+   "kind": "steady",
+   "rarity": 1,
+   "title": "The peak-end rule",
+   "body": "Psychologists found people judge an experience mostly by its most intense moment and its ending, not its length. In a 1993 study, most volunteers chose to repeat a longer cold-water trial over a shorter one, because the longer one ended a little less painfully.",
+   "chew": "What's one ending, of a day, a trip or a meeting, you could make better on purpose?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c127",
+   "kind": "steady",
+   "rarity": 1,
+   "title": "One-way or two-way door",
+   "body": "Jeff Bezos sorted decisions into two kinds. One-way doors are hard to undo, so they deserve slow, careful thought. Most choices are two-way doors: if you hate what's on the other side, you walk back through, so make them fast.",
+   "chew": "What two-way door have you been treating like a one-way door?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c128",
+   "kind": "steady",
+   "rarity": 0,
+   "title": "The planning fallacy",
+   "body": "Psychologists Daniel Kahneman and Amos Tversky named it in 1979: we guess how long our own projects will take by picturing the best case, even when similar ones ran late. The fix is to ask how long it actually took last time.",
+   "chew": "How long did your last 'quick' project really take?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c129",
+   "kind": "steady",
+   "rarity": 0,
+   "title": "Attention residue",
+   "body": "Business professor Sophie Leroy found that when you switch tasks, especially with the first one unfinished, part of your mind stays stuck on it and you do worse at the next. Bouncing between email and real work means neither gets your full brain.",
+   "chew": "What could you finish, or park with a quick note, before you switch to the next thing?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c130",
+   "kind": "funny",
+   "rarity": 1,
+   "title": "Dice jail",
+   "body": "Plenty of grown adults with office jobs have locked a d20 in 'dice jail' for rolling too many 1s, in full view of the other dice, as a warning. Nobody at the table thinks dice have feelings. The dice get sentenced anyway.",
+   "chew": "What object have you ever blamed like it had a grudge against you?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c131",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Powder day flu",
+   "body": "Every time a foot of fresh snow falls overnight, a strange illness sweeps through offices in mountain towns. Symptoms include a dramatic cough on the phone and a full recovery by about noon, right when the slopes get tracked out.",
+   "chew": "What's the one thing that would give you a mysterious morning illness?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c132",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Reply-all storm",
+   "body": "Someone accidentally emails the whole company. Forty people reply-all asking to be taken off the list. Then forty more reply-all asking everyone to please stop replying all.",
+   "chew": "What's the most chaotic email thread you've ever watched unfold?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c133",
+   "kind": "bender",
+   "rarity": 2,
+   "title": "One ball becomes two",
+   "body": "In 1924, Stefan Banach and Alfred Tarski proved you can split a solid ball into a handful of pieces and, just by moving and rotating them, rebuild two balls the same size as the first. The catch: the pieces are so scattered they have no volume, so no knife could cut them.",
+   "chew": "If math says it's possible and reality says no, which one is wrong?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c134",
+   "kind": "bender",
+   "rarity": 1,
+   "title": "Molyneux's question",
+   "body": "In 1688, William Molyneux asked: if someone born blind learned cubes and spheres by touch, then gained sight, could they tell which was which just by looking? In 2011, researchers tested newly sighted young patients in India. Right after surgery they did little better than guessing, but they improved within days.",
+   "chew": "What do you know so well by feel that you'd struggle to explain it in words?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c135",
+   "kind": "bender",
+   "rarity": 0,
+   "title": "The two envelopes",
+   "body": "Two envelopes hold cash, one with twice as much as the other, and you open yours to find $100. Switching seems smart, since you'd either gain $100 or lose $50. But the same logic would have said to switch no matter what you found, so where's the catch?",
+   "chew": "When has an argument sounded airtight to you right up until you followed it all the way?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c136",
+   "kind": "bender",
+   "rarity": 0,
+   "title": "Buridan's donkey",
+   "body": "Picture a donkey standing exactly halfway between two identical piles of hay. With no reason to prefer either, a perfectly logical donkey would never choose, and would starve. It's named after the medieval philosopher Jean Buridan, probably to poke fun at his ideas about choice.",
+   "chew": "What two equally good options are you stuck between, and would a coin flip really be worse?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c137",
+   "kind": "fuel",
+   "rarity": 2,
+   "title": "The block becomes the path",
+   "body": "Marcus Aurelius wrote that whatever blocks your path can become the path. A rude coworker becomes a chance to practice patience, an injury a chance to rebuild smarter. Skaters already live this: the stair set that slows everyone else down is the reason they showed up.",
+   "chew": "What's blocking you right now that could become the very thing you practice?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c138",
+   "kind": "fuel",
+   "rarity": 1,
+   "title": "Play to your outs",
+   "body": "When strong card players fall behind, they don't sulk. They count their outs, the few cards left in the deck that could still win, then play every turn so they're ready if one shows up. Sometimes it does.",
+   "chew": "When you're behind on something, what are your outs, and are you set up to use one?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c139",
+   "kind": "fuel",
+   "rarity": 0,
+   "title": "Fog of war",
+   "body": "In many strategy games the map starts dark and only reveals itself where your units go. Nobody waits for the whole map to appear before moving. Real plans work the same way: taking the next step is how you see the one after it.",
+   "chew": "What could you scout this week just to clear a little fog?",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "c140",
+   "kind": "fuel",
+   "rarity": 0,
+   "title": "Skate what's there",
+   "body": "Skateboarding grew up in drained pools, schoolyards and parking lots, long before most towns had skateparks. A curb, a bench or a few stairs was enough. Waiting for the perfect setup is often just a polite way of not starting.",
+   "chew": "What could you start this week with only what's already around you?",
+   "added": "2026-12-06"
   }
  ]
 }
