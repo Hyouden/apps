@@ -1,9 +1,9 @@
 {
- "ran": "2026-12-06T18:46:23.734Z",
+ "ran": "2026-12-07T23:52:21.383Z",
  "ok": true,
  "http": 200,
- "tournaments": 30,
- "events": 21,
- "decks": 2805,
- "cards": 852
+ "tournaments": 29,
+ "events": 22,
+ "decks": 3033,
+ "cards": 859
 }
