@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "cards": [
   {
    "id": "q001",
@@ -1297,6 +1297,134 @@
    "title": "With you",
    "q": "Finish this sentence: 'With you, I get to be...' Then tell me a moment this year when that felt completely true.",
    "added": "2026-12-06"
+  },
+  {
+   "id": "q163",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "Finish line",
+   "q": "As the year winds down, what's one thing you want to wrap up before January, and one you're happy to let roll over?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q164",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "Backup needed",
+   "q": "Is there a tough conversation coming up with work, family or friends? How can I back you up before or after it?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q165",
+   "kind": "reflect",
+   "rarity": 0,
+   "title": "Kindness spotted",
+   "q": "What's the kindest thing you saw me do this week, for you, the animals, or anyone else?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q166",
+   "kind": "reflect",
+   "rarity": 0,
+   "title": "Good call",
+   "q": "What's a choice we made together this year that turned out better than either of us expected?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q167",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "Inherited rules",
+   "q": "What's a rule about work, money or success you grew up with that you're still deciding whether to keep?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q168",
+   "kind": "deep",
+   "rarity": 1,
+   "title": "Fully known",
+   "q": "What part of you do you feel I understand best, and what part do you wish I understood better?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q169",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "Season job",
+   "q": "Would you rather work a whole winter at a mountain resort together, or house-sit a cabin full of rescue dogs and cats? Describe our typical day.",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q170",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "House cup",
+   "q": "Design our own household tournament: three events, the trophy, and the trash-talk rules. When's the first match?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q171",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Infomercial",
+   "q": "Pitch me like a late-night infomercial product: what do I do, what's the catch, and what's the 'but wait, there's more'?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q172",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Dramatic reading",
+   "q": "Perform the last text I sent you as a dramatic soap-opera monologue. Bonus points for a gasp and a slow turn to camera.",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q173",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "Mistletoe map",
+   "q": "If we hung mistletoe around the house, where are the three spots, and what kind of kiss does each one earn?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q174",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "Director's cut",
+   "q": "Pick one of our past dates and give it a director's cut with a steamier ending. I only get the trailer version for now.",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q175",
+   "kind": "intimate",
+   "rarity": 1,
+   "title": "Evolving desire",
+   "q": "How has what you want from intimacy changed since we first got together, and what's stayed exactly the same?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q176",
+   "kind": "intimate",
+   "rarity": 0,
+   "title": "Feeling wanted",
+   "q": "When do you feel most wanted by me? Is there a way I show desire that you'd like more of, or less of?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q177",
+   "kind": "love",
+   "rarity": 1,
+   "title": "Best gift",
+   "q": "What's the best gift I've given you that wasn't a thing, like a moment, a habit, or a choice I made?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "q178",
+   "kind": "love",
+   "rarity": 0,
+   "title": "Wish for you",
+   "q": "What's one wish you have for me in the new year, just for me and not for us?",
+   "added": "2026-12-13"
   }
  ]
 }
