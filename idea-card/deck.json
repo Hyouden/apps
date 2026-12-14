@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-13",
  "cards": [
   {
    "id": "c001",
@@ -1261,6 +1261,168 @@
    "body": "Skateboarding grew up in drained pools, schoolyards and parking lots, long before most towns had skateparks. A curb, a bench or a few stairs was enough. Waiting for the perfect setup is often just a polite way of not starting.",
    "chew": "What could you start this week with only what's already around you?",
    "added": "2026-12-06"
+  },
+  {
+   "id": "c141",
+   "kind": "deep",
+   "rarity": 1,
+   "title": "Life isn't short, it's leaky",
+   "body": "Seneca argued that life isn't too short; we just waste a lot of it. People who would never hand out their money give their hours away to anyone who asks. Time, he said, is the one thing it's right to be stingy with.",
+   "chew": "Who or what got the most of your hours this week, and did they earn them?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c142",
+   "kind": "deep",
+   "rarity": 2,
+   "title": "Looking for the looker",
+   "body": "When David Hume searched inside himself for a 'self,' he only ever caught a perception: heat, light, pain, a passing thought. He concluded the self is a bundle of experiences, not a thing underneath that has them. The Buddha's teaching of anatta, or no-self, reached a similar view over 2,000 years earlier.",
+   "chew": "If you're a bundle of experiences, who's reading this card right now?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c143",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "Beginner's mind",
+   "body": "Zen teachers prize shoshin, or 'beginner's mind': meeting something with the openness you had on your first try. Experts can start seeing only what they expect. Beginners notice everything, which is why a fresh eye sometimes spots what a veteran walks right past.",
+   "chew": "What's something you're good at that you could look at like it's your first day?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c144",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "One swallow, no summer",
+   "body": "Aristotle said one swallow doesn't make a summer, and one good day doesn't make a happy life. For him, happiness, or eudaimonia, wasn't a mood but a way of living well over years. By the same logic, one rotten Tuesday doesn't ruin it.",
+   "chew": "How would you rate your life if you judged it by the year instead of the day?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c145",
+   "kind": "steady",
+   "rarity": 1,
+   "title": "The bike shed problem",
+   "body": "C. Northcote Parkinson described a committee that approves an expensive atomic reactor in minutes, then argues at length over a bike shed. Few people understand reactors, but everyone understands sheds, so everyone has an opinion. Watch for meetings that spend their energy on the easiest part.",
+   "chew": "What's the bike shed in your current project, and what's the reactor nobody is talking about?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c146",
+   "kind": "steady",
+   "rarity": 1,
+   "title": "Try to break it",
+   "body": "In Peter Wason's 1960 experiment, people learned that 2-4-6 fit a secret rule and could test number triples of their own. Most tried ones like 8-10-12 that fit their guess and grew sure of it, but the rule was just 'any three rising numbers.' Good tests are ones that could prove you wrong.",
+   "chew": "What belief of yours have you only ever tested in ways that would confirm it?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c147",
+   "kind": "steady",
+   "rarity": 0,
+   "title": "The vital few",
+   "body": "Economist Vilfredo Pareto noticed that about 80% of Italy's land was owned by about 20% of its people. Lopsided splits like that show up all over: a handful of bugs often cause most crashes, and a few tasks often produce most results. Find your vital few and protect them.",
+   "chew": "Which small slice of what you did last week made most of the difference?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c148",
+   "kind": "steady",
+   "rarity": 0,
+   "title": "Ask why five times",
+   "body": "Toyota taught its workers to ask 'why?' about five times when something breaks. In one classic example, a machine stopped because a fuse blew, because a bearing wasn't oiled, because the oil pump was worn, because nothing kept metal scraps out. Fix that, not just the fuse.",
+   "chew": "What keeps going wrong for you that you've only ever fixed at the first 'why'?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c149",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "The undefeated guard dog",
+   "body": "Every day for years, your dog has barked at the mail carrier until the mail carrier left. Every single time, it worked. As far as your dog knows, it has never lost a fight.",
+   "chew": "What do you take credit for that was going to happen anyway?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c150",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Cat joins the meeting",
+   "body": "Your cat ignores your laptop all day. The second a video call with your boss starts, it strolls across the keyboard, sits down and plants its tail in front of the camera like it's presenting the quarterly numbers.",
+   "chew": "If your pets sat in on your meetings, which one would end up running them?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c151",
+   "kind": "funny",
+   "rarity": 1,
+   "title": "The dark lord Steve",
+   "body": "The DM spends weeks writing a dark lord with a tragic past and a name in an ancient tongue. The players can't pronounce it, so they call him Steve. By the final battle, even the DM calls him Steve.",
+   "chew": "What's the most serious thing in your life that could use a dumber nickname?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c152",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Twenty discs, three throws",
+   "body": "A disc golfer's bag holds twenty discs that look identical to everyone else. To the owner, each one has its own flight, its own job and possibly a name. They throw the same three every round.",
+   "chew": "What do you own a lot of 'just in case' but only ever use a little of?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c153",
+   "kind": "bender",
+   "rarity": 1,
+   "title": "Why is the night dark?",
+   "body": "If the universe were endless, unchanging and full of stars, every line of sight would end on one, and the night sky would blaze like a star's surface. Heinrich Olbers described this puzzle in 1823. The main answer is time: stars haven't shone forever, and light from far enough away hasn't reached us.",
+   "chew": "What else seems obvious only because you've never asked why?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c154",
+   "kind": "bender",
+   "rarity": 0,
+   "title": "Is your red my green?",
+   "body": "John Locke wondered whether a violet might look to one person the way a marigold looks to another. Both would learn to call it violet, sort colors the same way and never find out. Is there any test that could tell?",
+   "chew": "If you could see through a friend's eyes for one minute, what would you check first?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c155",
+   "kind": "bender",
+   "rarity": 0,
+   "title": "Russell's chicken",
+   "body": "Bertrand Russell pictured a chicken fed by the same man every day of its life. Each meal makes it surer the next one is coming, right up until the day he wrings its neck instead. Past patterns are evidence, never a guarantee.",
+   "chew": "What do you count on only because it has always happened before?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c156",
+   "kind": "fuel",
+   "rarity": 2,
+   "title": "Past the buzzer",
+   "body": "Tony Hawk first tried the 900, two and a half spins on a vert ramp, in 1989. At the 1999 X Games, time ran out while he was still falling. Organizers let him keep going, and on his eleventh attempt that day he landed it.",
+   "chew": "What have you been chipping away at long enough that you're due for attempt eleven?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c157",
+   "kind": "fuel",
+   "rarity": 0,
+   "title": "Learn your switch side",
+   "body": "Spin a 180 on a snowboard and you land riding switch, with your other foot leading. Learning to ride that way makes you feel like a beginner again for a while. Riders who put up with it get a whole second set of takeoffs, landings and lines.",
+   "chew": "What's your weak side, at work or at play, that would double your options if you trained it?",
+   "added": "2026-12-13"
+  },
+  {
+   "id": "c158",
+   "kind": "fuel",
+   "rarity": 1,
+   "title": "Go grind, then come back",
+   "body": "When a boss keeps flattening you in an RPG, you don't uninstall the game. You go grind a few levels, upgrade your gear and come back. A wall you can't get past today usually means 'not yet,' and 'not yet' comes with a training plan.",
+   "chew": "What wall are you stuck at that a few more levels of practice would get you past?",
+   "added": "2026-12-13"
   }
  ]
 }
