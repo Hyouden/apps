@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2027-01-01",
  "cards": [
   {
    "id": "q001",
@@ -1425,6 +1425,134 @@
    "title": "Wish for you",
    "q": "What's one wish you have for me in the new year, just for me and not for us?",
    "added": "2026-12-13"
+  },
+  {
+   "id": "q179",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "Home fix",
+   "q": "Is anything around the house bugging you lately, like clutter, a repair or a room that never works? Let's pick one to tackle this week.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q180",
+   "kind": "checkin",
+   "rarity": 0,
+   "title": "January reset",
+   "q": "New year, clean slate: what's one shared routine, like bedtime, meals or dog walks, you'd like us to restart or rethink this month?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q181",
+   "kind": "reflect",
+   "rarity": 1,
+   "title": "Photo memory",
+   "q": "Pull up a photo of us from at least a year ago. What do you remember about that day that the picture doesn't show?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q182",
+   "kind": "reflect",
+   "rarity": 0,
+   "title": "Wrong guess",
+   "q": "Was there a moment this week when you guessed what I was thinking or feeling and got it wrong? What tipped you off?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q183",
+   "kind": "deep",
+   "rarity": 0,
+   "title": "What matters",
+   "q": "What gives your life the most meaning right now, and is it what you thought it would be ten years ago?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q184",
+   "kind": "deep",
+   "rarity": 1,
+   "title": "Go easy",
+   "q": "What's something you've had to forgive yourself for, and how can I help when you're being hard on yourself?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q185",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "Fridge cook-off",
+   "q": "We each make a dish from whatever's in the kitchen right now. What are you making, and who gets to judge: us, or the dogs?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q186",
+   "kind": "fun",
+   "rarity": 0,
+   "title": "Three-hour escape",
+   "q": "Plan a three-hour escape this weekend that costs almost nothing. Where do we go, what do we bring, and what's the one photo we must take?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q187",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Recalculating",
+   "q": "If I were the voice in a navigation app, how would I give directions? Do a thirty-second demo, including what I say when you miss a turn.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q188",
+   "kind": "funny",
+   "rarity": 0,
+   "title": "Emoji story",
+   "q": "Tell the story of our relationship in exactly five emojis. I have to guess what each one means.",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q189",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "That voice",
+   "q": "What's something about my voice, like a certain tone or the way I say your name, that really gets to you?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q190",
+   "kind": "spicy",
+   "rarity": 0,
+   "title": "Chairlift stall",
+   "q": "The chairlift stops and we're stuck up there together for ten minutes. How do you make it the most memorable ride of the day?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q191",
+   "kind": "intimate",
+   "rarity": 0,
+   "title": "Pause button",
+   "q": "If either of us wants to pause or slow things down in the moment, what word or signal would feel easiest and most natural to use?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q192",
+   "kind": "intimate",
+   "rarity": 0,
+   "title": "Our best nights",
+   "q": "Without getting into details, what do you think made our best nights together so good: the mood, the timing, or how connected we felt?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q193",
+   "kind": "love",
+   "rarity": 1,
+   "title": "Dear past me",
+   "q": "What would you tell the version of you from before we met about the person you'd end up loving?",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "q194",
+   "kind": "love",
+   "rarity": 0,
+   "title": "Lean on you",
+   "q": "What's a quality of mine you lean on so often that you barely notice it anymore?",
+   "added": "2027-01-01"
   }
  ]
 }
